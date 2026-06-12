@@ -1,0 +1,16 @@
+const sentence = "  javascript — это просто!  ";
+const trimmed = sentence.trim();
+const result = trimmed[0].toUpperCase() + trimmed.slice(1);
+console.log("2.1:", result);
+const lastName = "Иванов";
+const firstName = "Иван";
+const group = "ИСР-21";
+const gpa = 4.75;
+console.log(`2.2 Студент ${lastName} ${firstName}, группа ${group}, средний балл: ${gpa}`);
+const dateStr = "2025-03-15";
+const [year, month, day] = dateStr.split("-");
+console.log(`2.3 Дата: ${day}.${month}.${year}`);
+const devStr = "Node.js разработчик";
+console.log("2.4 Начинается с 'Node'?", devStr.startsWith("Node"));    
+console.log("2.4 Заканчивается на 'разработчик'?", devStr.endsWith("разработчик")); 
+const accountNumber = 42;
