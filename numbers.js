@@ -1,0 +1,13 @@
+const temperature = 36.6789;
+console.log("1.1 Температура:", temperature.toFixed(1));
+const a = 17;
+const b = 5;
+console.log("1.2 Целочисленное деление 17 / 5:", Math.floor(a / b)); 
+console.log("1.2 Остаток от деления 17 % 5:", a % b);    
+const randomNum = Math.floor(Math.random() * 10) + 1;
+console.log("1.3 Случайное число от 1 до 10:", randomNum);
+console.log("1.4 Является ли числом '100' / 5?", !isNaN("100" / 5)); 
+console.log("1.4 Является ли числом 'сто' / 5?", !isNaN("сто" / 5)); 
+const numbers = [14, -3, 77, 0, -100, 42];
+console.log("1.5 Максимум:", Math.max(...numbers)); 
+console.log("1.5 Минимум:", Math.min(...numbers));  
